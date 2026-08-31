@@ -1,27 +1,36 @@
+# Python Virtual Environments
 .venv/
 venv/
 ENV/
 env/
-#cache python
+
+# Python Cache
 __pycache__/
 *.py[cod]
 
-# Checkpoints Jupyter
+# Jupyter Checkpoints
 .ipynb_checkpoints/
 
-#  (Raw / Silver / Gold)
+# Local Data Storage (Raw / Silver / Gold)
 *.duckdb
 *.db
 *.wal
-data/01_bronze/*
+data/01_raw/*
 data/02_silver/*
 data/03_gold/*
 !data/**/.gitkeep
 
-# configs sense
+# Environment variables & secrets
 .env
 *.env
 
-# system Ope
+# Terraform Local State & Credentials (CRÍTICO)
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+!terraform.tfvars.example
+
+# System OS Files
 .DS_Store
 Thumbs.db
